@@ -1,6 +1,6 @@
 # TechNova - Site Informativo
 
-Este é um projeto de site informativo desenvolvido para um cliente fictício chamado **TechNova**, uma empresa de tecnologia. O site foi criado como parte do **curso "HTML and CSS in depth"** da série de nove cursos de Front End da Meta no Coursera.
+Olá pessoal! Este é um projeto de site informativo desenvolvido para um **cliente fictício** chamado **TechNova**, uma **empresa de tecnologia**. O site foi criado como parte do **curso "HTML and CSS in depth"** da série de nove cursos de Front End da Meta no Coursera.
 
 ## Sobre o Projeto
 
